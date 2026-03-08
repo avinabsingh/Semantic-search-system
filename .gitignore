@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.cache/
+
+# Large generated files
+data/document_embeddings.npy
+data/vector_index.pkl
+data/fuzzy_clusters.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
